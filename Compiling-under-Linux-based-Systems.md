@@ -1,4 +1,4 @@
-## Compiling OTHire on Linux based Systems
+## Compiling OTHire under Linux based Systems
 
 - Installing required packages
 
