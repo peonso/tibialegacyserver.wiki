@@ -1,4 +1,4 @@
-## Compiling OTHire on Debian 7
+## Compiling OTHire under Debian 7
 
 Start by getting your dependencies:
 
