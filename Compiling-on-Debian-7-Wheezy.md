@@ -6,11 +6,11 @@ Start by getting your dependencies:
 
 Then lets clone this repository:
 
-``git clone https://github.com/TwistedScorpio/OTHire``
+``git clone https://github.com/peonso/tibialegacyserver``
 
 Now go to the source location:
 
-``cd source``
+``cd src``
 
 Lets generate out build files:
 
