@@ -1,10 +1,3 @@
-actions/movements folder structure
-
-	|- quests
-	|- rookgaard
-		|- quests
-	|- mainland
-
 
 	1000-1999|aid|act|level doors
 	2000|aid|act|system.lua
