@@ -131,7 +131,7 @@
 	20037		|uid|STG|elvenbane 2
 	20038		|uid|STG|elvenbane 3
 	20039		|uid|STG|elvenbane 4
-	20040		|uid|STG|fibula 1
+	20040		|uid|STG|fibula 1 - key 3980
 	20041		|uid|STG|fibula 2
 	20042		|uid|STG|fibula 3
 	20043		|uid|STG|fibula 4
@@ -176,7 +176,7 @@
 	20082		|uid|STG|tomb 6
 	20083		|uid|STG|tomb 7
 	20084		|uid|STG|triple UH
-	20085		|uid|STG|key 3980 - fibula
+	20085		|uid|STG| ?
 	20086		|uid|STG|key 6010 - parchment
 	20087		|uid|STG|black knight 1
 	20088		|uid|STG|black knight 2
