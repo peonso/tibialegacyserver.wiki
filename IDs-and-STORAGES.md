@@ -156,7 +156,7 @@
 	20062		|uid|STG|paradox 2
 	20063		|uid|STG|paradox 3
 	20064		|uid|STG|paradox 4
-	20065		|uid|STG|plate armor
+	20065		|uid|STG| ?
 	20066		|uid|STG|poh book
 	20067		|uid|STG|postman 1
 	20068		|uid|STG|postman 2
@@ -176,7 +176,7 @@
 	20082		|uid|STG|tomb 6
 	20083		|uid|STG|tomb 7
 	20084		|uid|STG|triple UH
-	20085		|uid|STG| ?
+	20085		|uid|STG|plate armor
 	20086		|uid|STG|key 6010 - parchment
 	20087		|uid|STG|black knight 1
 	20088		|uid|STG|black knight 2
