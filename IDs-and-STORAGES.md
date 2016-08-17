@@ -156,12 +156,12 @@
 	20062		|uid|STG|paradox 2
 	20063		|uid|STG|paradox 3
 	20064		|uid|STG|paradox 4
-	20065		|uid|STG| ?
+	20065		|uid|STG|power ring 2
 	20066		|uid|STG|poh book
 	20067		|uid|STG|postman 1
 	20068		|uid|STG|postman 2
 	20069		|uid|STG|postman 3
-	20070		|uid|STG|power ring
+	20070		|uid|STG|power ring 1
 	20071		|uid|STG|shadowtorn 1
 	20072		|uid|STG|shadowtorn 2
 	20073		|uid|STG|shadowtorn 3
