@@ -61,8 +61,8 @@
 	10002		|uid|STG|bear room 2
 	10003		|uid|STG|bear room 3
 	10004		|uid|STG|bear room 4
-	10005		|uid|STG|captain iglues 1
-	10006		|uid|STG|captain iglues 2
+	10005		|uid|STG|captain iglues
+	10006		?
 	10007		|uid|STG|doublet
 	10008		|uid|STG|dragon
 	10009		|uid|STG|honey flower
@@ -90,6 +90,8 @@
 	11009		|aid|act|lever_wall_3.lua
 	11010		|aid|act|lever_wall_4.lua
 	11011		|aid|act|lever_wall_5.lua
+ 	11012		|aid|act|lever_katana.lua
+	11013		|aid|act|door_katana.lua
 ### Mainland - uniqueid
 	20000		|uid|STG|ank book
 	20001		|uid|STG|annihilator 1
