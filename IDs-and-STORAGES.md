@@ -133,7 +133,7 @@
 	20037		|uid|STG|elvenbane 2
 	20038		|uid|STG|elvenbane 3
 	20039		|uid|STG|elvenbane 4
-	20040		|uid|STG|fibula 1 - key 3980
+	20040		|uid|STG|key 3980 - fibula 1
 	20041		|uid|STG|fibula 2
 	20042		|uid|STG|fibula 3
 	20043		|uid|STG|fibula 4
