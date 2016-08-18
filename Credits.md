@@ -40,7 +40,7 @@ Some notable mentions.
 
 - [Chris](https://otland.net/members/chris.13882/) is the one how ripped off old tibia.com layout.
 - Remere/[hjnilsson](https://github.com/hjnilsson) developed and [Mignari](https://github.com/Mignari) is maintaining, [Remere's Map Editor](https://github.com/hjnilsson/rme), an imprescindible tool to make it all possible.
-- All the anonymous trackers that made the old Tibia map available.
+- Leaked 7.7 files, [OtLand thread](https://otland.net/threads/realots-7-7-cipsoft-files-virgin.244562/).
 - People that made scripts and compilied datapacks and worked on it, as [Nottinghster](https://otland.net/members/nottinghster.3619/). The Datapacks: [Tibia old](https://otland.net/threads/7-6-tibia-old-full-release.211679/), [MasterCores](https://otland.net/threads/mastercores-com-7-40-complete-release.158489/), [Yet Another](https://otland.net/threads/yet-another-7-6-real-datapack.241055/), [Free Full ReaMap](https://otland.net/threads/free-full-reamap-datapack-7-6-7-7-otx.238492/), [Datapack Avesta](https://otland.net/threads/data-pack-7-6-avesta-real-map-quests.201508).
 
 ## Tibia Legacy Server ::.
