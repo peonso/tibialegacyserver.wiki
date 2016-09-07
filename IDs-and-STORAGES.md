@@ -201,5 +201,6 @@
 	31005		|STORAGE_SERVERRECORD|record.lua
 	31006		|STORAGE_POWERGAMERS|powergamers.lua
 	31007		|STORAGE_ZNOTEAAC|report.lua
+	31008		|STORAGE_LOOTMESSAGE|lootmessage.lua
 ### placeholder ids
 	50000+		ids that need to be sorted
