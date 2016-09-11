@@ -62,7 +62,7 @@
 	10003		|uid|STG|bear room 3
 	10004		|uid|STG|bear room 4
 	10005		|uid|STG|captain iglues
-	10006		?
+	10006		|uid|STG|combat knife
 	10007		|uid|STG|doublet
 	10008		|uid|STG|dragon
 	10009		|uid|STG|honey flower
