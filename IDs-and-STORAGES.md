@@ -78,6 +78,8 @@
 	10019		|uid|STG|banana 1
 	10020		|uid|STG|banana 2
 	10021		|uid|STG|torch
+	10022		|uid|STG|goblin temple 1
+	10023		|uid|STG|goblin temple 2
 ### Rookgaard - actionid
 	11001		|aid|mov|level_bridge.lua
 	11002		|aid|mov|premium_bridge.lua
