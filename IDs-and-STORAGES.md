@@ -190,6 +190,9 @@
 	20091		|uid|STG|fire axe 1
 	20092		|uid|STG|key 3899 - paradox
 	20093		|uid|STG|key 5010 - black knight
+	20094		|uid|STG|Alawar's Vault Quest 1
+	20095		|uid|STG|Alawar's Vault Quest 2
+	20096		|uid|STG|key 4503 - Alawar's Vault Quest
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
