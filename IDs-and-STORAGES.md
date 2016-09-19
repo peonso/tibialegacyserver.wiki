@@ -199,7 +199,8 @@
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
 	25003		|aid|act|Postman doors
-	25004		|aid|act|lever - Alawar's Vault Quest
+	25004		|aid|act|lever - Alawar's Vault quest
+	25005		|aid|act|lever - Edron orc cave
 	30020-30100	|aid|mov|citizen.lua
 ### General storages
 	30200-30205	|STORAGE_BLESSES|functions.lua
