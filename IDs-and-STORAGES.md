@@ -2,6 +2,7 @@
 	  100		|aid|act|pick holes
 	  101		|aid|act|closed doors
 	  102		|aid|act|teleportdrawwell.lua
+	  103		|aid|act|non-decaying splash
 	 1001-1999	|aid|act|level doors
 	 2000		|aid|act|system.lua
 	 2001		|aid|act|system2.lua
