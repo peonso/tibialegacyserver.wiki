@@ -195,6 +195,7 @@
 	20096		|uid|STG|key 4503 - Folda Protected Area
 	20097		|uid|STG|key 4501 - Alawar's Vault Cave
 	20098		|uid|STG|key 4502 - Alawar's Vault Quest
+	20099		|uid|STG|key 5000 - Wyda's house
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
