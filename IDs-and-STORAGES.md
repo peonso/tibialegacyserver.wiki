@@ -207,6 +207,7 @@
 	25004		|aid|act|lever - Alawar's Vault quest
 	25005		|aid|act|lever - Edron orc cave
 	25006		|aid|act|lever - behemoth quest
+	25007		|aid|act|lever - MoLS entrance
 	30020-30100	|aid|mov|citizen.lua
 ### General storages
 	30200-30205	|STORAGE_BLESSES|functions.lua
