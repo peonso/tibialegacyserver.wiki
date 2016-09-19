@@ -45,7 +45,7 @@
 	 4023		|aid|act|
 	 4037		|aid|act|
 	 4055		|aid|act|
-	 4501		|aid|act|Folda
+	 4501		|aid|act|Alawar's Vault Cave
 	 4502		|aid|act|Alawar's Vault
 	 4503		|aid|act|Folda Protected Area
 	 4600		|aid|act|Rookgaard academy silver key
@@ -193,7 +193,7 @@
 	20094		|uid|STG|Alawar's Vault Quest 1
 	20095		|uid|STG|Alawar's Vault Quest 2
 	20096		|uid|STG|key 4503 - Folda Protected Area
-	20097		|uid|STG|key 4501 - Alawar's Vault Quest
+	20097		|uid|STG|key 4501 - Alawar's Vault Cave
 	20098		|uid|STG|key 4502 - Alawar's Vault Quest
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
