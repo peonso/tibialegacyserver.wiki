@@ -196,6 +196,8 @@
 	20097		|uid|STG|key 4501 - Alawar's Vault Cave
 	20098		|uid|STG|key 4502 - Alawar's Vault Quest
 	20099		|uid|STG|key 5000 - Wyda's house
+	20100		|uid|STG|circle room 1
+	20101		|uid|STG|circle room 2
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
