@@ -52,7 +52,7 @@
 	 4601		|aid|act|Bear room cooper key
 	 4603		|aid|act|Katana room silver key
 	 5000		|aid|act|Wyda silver key
-	 5002		|aid|act|Black knight silver key http://www.tibiawiki.com.br/wiki/Key_5002
+	 5002		|aid|act|Black knight silver key (not available)
 	 5010		|aid|act|Black Knight silver key
 	 5050		|aid|act|Dark Catedral bone key
 	 6010		|aid|act|Demon Quest golden key
