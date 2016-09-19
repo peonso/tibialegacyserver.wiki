@@ -199,6 +199,7 @@
 	20100		|uid|STG|circle room 1
 	20101		|uid|STG|circle room 2
 	20102		|uid|STG|dark armor
+	20103		|uid|STG|dead archer
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
