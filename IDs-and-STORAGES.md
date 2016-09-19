@@ -21,7 +21,7 @@
 	 3301		|aid|act|bright sword quest cooper key
 	 3302		|aid|act|bright sword quest silver key
 	 3303		|aid|act|bright sword quest cooper key
-	 3304		|aid|act|
+	 3304		|aid|act|bright sword quest golden key
 	 3350		|aid|act|
 	 3520		|aid|act|
 	 3600		|aid|act|
@@ -204,6 +204,7 @@
 	20104		|uid|STG|key 3301 - bright sword quest
 	20105		|uid|STG|key 3302 - bright sword quest
 	20106		|uid|STG|key 3303 - bright sword quest
+	20107		|uid|STG|key 3305 - bright sword quest
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
@@ -213,6 +214,7 @@
 	25006		|aid|act|lever - behemoth quest
 	25007		|aid|act|lever - MoLS entrance
 	25008		|aid|act|lever - MoLS trap
+	25009		|aid|act|lever - bright sword quest oven
 	30020-30100	|aid|mov|citizen.lua
 ### General storages
 	30200-30205	|STORAGE_BLESSES|functions.lua
