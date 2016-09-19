@@ -18,9 +18,9 @@
 	 3012		|aid|act|Hellgate key
 	 3033		|aid|act|
 	 3142		|aid|act|
-	 3301		|aid|act|
-	 3302		|aid|act|
-	 3303		|aid|act|
+	 3301		|aid|act|bright sword quest cooper key
+	 3302		|aid|act|bright sword quest silver key
+	 3303		|aid|act|bright sword quest cooper key
 	 3304		|aid|act|
 	 3350		|aid|act|
 	 3520		|aid|act|
@@ -201,6 +201,7 @@
 	20101		|uid|STG|circle room 2
 	20102		|uid|STG|dark armor
 	20103		|uid|STG|dead archer
+	20104		|uid|STG|key 3301 - bright sword quest
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
