@@ -205,7 +205,7 @@
 	20104		|uid|STG|key 3301 - bright sword quest
 	20105		|uid|STG|key 3302 - bright sword quest
 	20106		|uid|STG|key 3303 - bright sword quest
-	20107		|uid|STG|key 3305 - bright sword quest
+	20107		|uid|STG|key 3304 - bright sword quest
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
@@ -216,7 +216,8 @@
 	25007		|aid|act|lever - MoLS entrance
 	25008		|aid|act|lever - MoLS trap
 	25009		|aid|act|lever - bright sword quest oven
-	25010		|aid|act|lever - bright sword quest power ring
+	25010		|aid|act|lever - bright sword quest ring
+	25011		|aid|act|lever - bright sword quest barrel
 	30020-30100	|aid|mov|citizen.lua
 ### General storages
 	30200-30205	|STORAGE_BLESSES|functions.lua
