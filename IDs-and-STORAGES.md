@@ -216,6 +216,7 @@
 	25007		|aid|act|lever - MoLS entrance
 	25008		|aid|act|lever - MoLS trap
 	25009		|aid|act|lever - bright sword quest oven
+	25010		|aid|act|lever - bright sword quest power ring
 	30020-30100	|aid|mov|citizen.lua
 ### General storages
 	30200-30205	|STORAGE_BLESSES|functions.lua
