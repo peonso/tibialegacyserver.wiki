@@ -25,7 +25,7 @@
 	 3304		|aid|act|bright sword quest golden key
 	 3350		|aid|act|
 	 3520		|aid|act|
-	 3600		|aid|act|
+	 3600		|aid|act|ghoul room quest silver key
 	 3610		|aid|act|
 	 3620		|aid|act|
 	 3650		|aid|act|
@@ -37,7 +37,7 @@
 	 3801		|aid|act|
 	 3802		|aid|act|
 	 3899		|aid|act|Paradox Tower  key
-	 3940		|aid|act|
+	 3940		|aid|act|fibula dungeon wooden/copper key
 	 3950		?
 	 3960		?
 	 3980		|aid|act|
@@ -206,6 +206,7 @@
 	20105		|uid|STG|key 3302 - bright sword quest
 	20106		|uid|STG|key 3303 - bright sword quest
 	20107		|uid|STG|key 3304 - bright sword quest
+	20108		|uid|STG|key 3600 - ghoul room quest
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
