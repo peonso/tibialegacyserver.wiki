@@ -202,11 +202,13 @@
 	20101		|uid|STG|circle room 2
 	20102		|uid|STG|dark armor
 	20103		|uid|STG|dead archer
-	20104		|uid|STG|key 3301 - bright sword quest
-	20105		|uid|STG|key 3302 - bright sword quest
-	20106		|uid|STG|key 3303 - bright sword quest
-	20107		|uid|STG|key 3304 - bright sword quest
-	20108		|uid|STG|key 3600 - ghoul room quest
+	20104		|uid|STG|key 3301 - bright sword
+	20105		|uid|STG|key 3302 - bright sword
+	20106		|uid|STG|key 3303 - bright sword
+	20107		|uid|STG|key 3304 - bright sword
+	20108		|uid|STG|key 3600 - ghoul room
+	20109		|uid|STG|ghoul room 1
+	20110		|uid|STG|ghoul room 2
 ### Mainland - actionids
 	25001		|aid|act|Tombs entrances
 	25002		|aid|act|Scarab and coins
