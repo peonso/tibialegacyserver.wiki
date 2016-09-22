@@ -1,7 +1,7 @@
 ### Generic - actionid
 	  100		|aid|act|pick holes
 	  101		|aid|act|closed doors
-	  102		|aid|act|teleportdrawwell.lua
+	  102		|aid|act|teleport_drawwell.lua
 	  103		|aid|act|non-decaying splash
 	 1001-1999	|aid|act|level doors
 	 2000		|aid|act|system.lua
@@ -40,7 +40,7 @@
 	 3940		|aid|act|Fibula dungeon wooden/copper key
 	 3950		|aid|act|Fibula cyclops wooden key (not available)
  	 3960		|aid|act|Fibula flute room wooden/bone key (not available)
-	 3980		|aid|act|
+	 3980		|aid|act|Fibula dungeon golden key
 	 4001		|aid|act|
 	 4009		|aid|act|
 	 4022		|aid|act|
