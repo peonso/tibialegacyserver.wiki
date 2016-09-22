@@ -37,9 +37,9 @@
 	 3801		|aid|act|
 	 3802		|aid|act|
 	 3899		|aid|act|Paradox Tower  key
-	 3940		|aid|act|fibula dungeon wooden/copper key
-	 3950		?
-	 3960		?
+	 3940		|aid|act|Fibula dungeon wooden/copper key
+	 3950		|aid|act|Fibula cyclops wooden key (not available)
+ 	 3960		|aid|act|Fibula flute room wooden/bone key (not available)
 	 3980		|aid|act|
 	 4001		|aid|act|
 	 4009		|aid|act|
