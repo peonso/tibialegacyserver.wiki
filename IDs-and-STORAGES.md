@@ -38,8 +38,8 @@
 	 3802		|aid|act|
 	 3899		|aid|act|Paradox Tower  key
 	 3940		|aid|act|Fibula dungeon wooden/copper key
-	 3950		|aid|act|Fibula cyclops wooden key (not available)
- 	 3960		|aid|act|Fibula flute room wooden/bone key (not available)
+	 3950		|aid|act|(not available) Fibula cyclops wooden key
+ 	 3960		|aid|act|(not available) Fibula flute room wooden/bone key
 	 3980		|aid|act|Fibula dungeon golden key
 	 4001		|aid|act|
 	 4009		|aid|act|
@@ -54,7 +54,7 @@
 	 4601		|aid|act|Bear room cooper key
 	 4603		|aid|act|Katana room silver key
 	 5000		|aid|act|Wyda silver key
-	 5002		|aid|act|Black knight silver key (not available)
+	 5002		|aid|act|(not available) Black knight silver key
 	 5010		|aid|act|Black Knight silver key
 	 5050		|aid|act|Dark Catedral bone key
 	 6010		|aid|act|Demon Quest golden key
