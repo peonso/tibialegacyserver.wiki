@@ -221,6 +221,7 @@
 	25009		|aid|act|lever - bright sword quest oven
 	25010		|aid|act|lever - bright sword quest ring
 	25011		|aid|act|lever - bright sword quest barrel
+	25012		|aid|act|parchment
 	30020-30100	|aid|mov|citizen.lua
 ### General storages
 	30200-30205	|STORAGE_BLESSES|functions.lua
