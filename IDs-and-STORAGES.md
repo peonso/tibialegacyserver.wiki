@@ -235,6 +235,6 @@
 	31006		|STORAGE_POWERGAMERS|powergamers.lua
 	31007		|STORAGE_ZNOTEAAC|report.lua
 	31008		|STORAGE_LOOTMESSAGE|lootmessage.lua
-	49786		|STORAGE_SENDROOK|config.lua
+	31009		|STORAGE_SENDROOK|config.lua
 ### placeholder ids
 	50000+		ids that need to be sorted
