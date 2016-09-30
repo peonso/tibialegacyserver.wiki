@@ -224,8 +224,6 @@
 	25012		|aid|act|parchment
 	25013		|aid|act|demons edrons
 	25014		|aid|act|lever - demon helmet
-
-https://github.com/peonso/tibialegacyserver/issues/47
 	30020-30100	|aid|mov|citizen.lua
 ### General storages
 	30200-30205	|STORAGE_BLESSES|functions.lua
